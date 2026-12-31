@@ -243,6 +243,15 @@ const GALERIA: GaleriaItem[] = [
     data: '2026-05-09',
     destaque: false,
   },
+  {
+    id: 26,
+    titulo: 'Quadro de nascimento personalizado',
+    descricao: 'Com os dados do nascimento e espaço para a foto do bebé. Vídeo acelerado 3×.',
+    imagens: ['/videos/quadro-nascimento-poster.webp'],
+    video_timelapse: '/videos/quadro-nascimento.mp4',
+    data: '2026-12-10',
+    destaque: false,
+  },
   // Portfólio: peças que reproduzem marcas ou pessoas reais. Mostram o que a
   // impressora faz, mas não estão à venda (decisão do dono, 2026-10-23).
   {
